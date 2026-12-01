@@ -1,6 +1,6 @@
 <?php
 
-namespace Models;
+namespace App\Models; // Было Models
 
 use Bitrix\Iblock\ElementTable;
 use Bitrix\Iblock\PropertyEnumerationTable;

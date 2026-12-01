@@ -1,9 +1,9 @@
 <?php
     
-namespace Models\Lists;
+namespace App\Models\Lists;
 
 use Bitrix\Main\Entity\ReferenceField;
-use Models\AbstractIblockPropertyValuesTable;
+use App\Models\AbstractIblockPropertyValuesTable;
 
 class DoctorsPropertyValuesTable extends AbstractIblockPropertyValuesTable
 {
@@ -12,10 +12,10 @@ class DoctorsPropertyValuesTable extends AbstractIblockPropertyValuesTable
     public static function getMap(): array
     {
         $map = [
-            'CITY' => new ReferenceField(  
-                'CITY', 
-                CarCityPropertyValuesTable::class, 
-                ['=this.CITY_ID' => 'ref.IBLOCK_ELEMENT_ID']
+            'DOCTOR' => new ReferenceField(  
+                'DOCTOR', 
+                ProceduresPropertyValuesTable::class, 
+                ['=this.DOCTOR_ID' => 'ref.IBLOCK_ELEMENT_ID']
             ),
         ];
 
