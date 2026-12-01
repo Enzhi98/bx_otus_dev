@@ -1,7 +1,7 @@
 
 #Не храним папку Bitrix в GIT
 /bitrix/*
-
+ /local/logs/exceptions.log.old
 /.access.php
 /.bottom.menu.php
 /.department.menu_ext.php

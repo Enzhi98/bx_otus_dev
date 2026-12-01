@@ -30,7 +30,7 @@ Asset::getInstance()->addCss('//cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bo
         </div>
         <ul class="list-group list-group-flush">
             <li class="list-group-item list-group-item-action">
-                <a href="#"
+                <a href="/services/lists/16/view/0/"
                    class="d-flex justify-content-between align-items-center">
                 <span>
                     Список врачей
@@ -41,7 +41,7 @@ Asset::getInstance()->addCss('//cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bo
                 </a>
             </li>
             <li class="list-group-item list-group-item-action">
-                <a href="#"
+                <a href="/services/lists/17/view/0/?list_section_id="
                    class="d-flex justify-content-between align-items-center">
                 <span>
                     Список процедур
@@ -52,7 +52,7 @@ Asset::getInstance()->addCss('//cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bo
                 </a>
             </li>
             <li class="list-group-item list-group-item-action">
-                <a href="#"
+                <a href="/doctors/"
                    class="d-flex justify-content-between align-items-center">
                 <span>
                     Врачи и процедуры
@@ -63,7 +63,7 @@ Asset::getInstance()->addCss('//cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bo
                 </a>
             </li>
             <li class="list-group-item list-group-item-action">
-                <a href="/bitrix/admin/fileman_file_view.php?path=/local/App/Debug/Log.php"
+                <a href="/bitrix/admin/fileman_file_view.php?path=%2Flocal%2FApp%2FModels%2FAbstractIblockPropertyValuesTable.php&site=s1&lang=ru"
                    class="d-flex justify-content-between align-items-center">
                 <span>
                     Ссылки на просмотр кода основных файлов ДЗ (связь таблиц и ORM)
